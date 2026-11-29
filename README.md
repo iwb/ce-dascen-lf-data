@@ -15,7 +15,6 @@ This repository contains a dataset from a learning factory, which was collected 
 - [Contact](#contact)
 - [Introduction](#introduction)
 - [Dataset](#dataset)
-- [Dataset Details](#dataset-details)
 - [Cross-Scenario Data Analysis](#cross-scenario-data-analysis)
 - [Citation](#citation)
 - [License](#license)
@@ -57,7 +56,7 @@ Proceedings of the 58th CIRP Conference on Manufacturing Systems 2025
 
 [For more details, see the published article (Link)](https://doi.org/10.1016/j.procir.2025.03.040) 
 
-The dataset was used to validate the simulation framework [ce-dascen-sim](https://github.com/iwb/ce-dascen-sim)(https://doi.org/10.5281/zenodo.23281882). The handling times per process step served as simulation input, and the utilization rates and lead times served as reference values. The associated research article is currently under review and will be referenced here after its publication.
+The dataset was used to validate the simulation framework [ce-dascen-sim](https://github.com/iwb/ce-dascen-sim) (https://doi.org/10.5281/zenodo.23281882). The handling times per process step served as simulation input, and the utilization rates and lead times served as reference values. The associated research article is currently under review and will be referenced here after its publication.
 
 ### Experimental Design
 A disassembly graph containing over 60 components was used to design four quality levels for the cars: Hail Damage (HD), Rear Damage (RD), Total Loss (TL), and Shock Absorber defects (SA). For each quality level, disassembly sequences were defined based on the graph structure. These sequences were subsequently translated into quality- and scenario-specific work instructions, which provided operators with a step-by-step disassembly plan and routing information for each production order.
@@ -255,7 +254,7 @@ This section presents the aggregated disassembly time statistics across all six 
 
 ### Process Step Times
 
-Tables 5 and 6 present the average handling and disassembly times per process step across all scenarios. **Handling time** (Table 5) includes both disassembly time (component removal) and movement time (transport to next buffer). It represents the total time from when a component enters a workstation until it exits. As outlined in Table 6, the **disassembly time** does not include the operator's moving time. It represents solely the duration during which the worker actively processes the component. Both raw and cleaned values are provided. Outliers were removed using the interquartile range (IQR) method to support the reproducibility of the results. Please note that due to the inconsistent quality of incoming products, there may be significant variations in disassembly times. In some cases, the disassembly of components proved challenging, often due to the presence of worn screws. This is an example of the unpredictable behavior that can occur in disassembly systems. **Manual work** was carried out by hand, while **automated work** was carried out using a cordless screwdriver.
+Tables 5 and 6 present the average handling and disassembly times per process step across all scenarios. **Handling time** (Table 5) includes both disassembly time (component removal) and waiting time at the workstation. It represents the total time from when a component enters a workstation until it exits. As outlined in Table 6, the **disassembly time** does not include the operator's moving time. It represents solely the duration during which the worker actively processes the component. Both raw and cleaned values are provided. Outliers were removed using the interquartile range (IQR) method to support the reproducibility of the results. Please note that due to the inconsistent quality of incoming products, there may be significant variations in disassembly times. In some cases, the disassembly of components proved challenging, often due to the presence of worn screws. This is an example of the unpredictable behavior that can occur in disassembly systems. **Manual work** was carried out by hand, while **automated work** was carried out using a cordless screwdriver.
 
 
 <table>
@@ -335,7 +334,7 @@ Tables 5 and 6 present the average handling and disassembly times per process st
 
 
 **Notes for Tables 5 and 6:**
-- **Handling time** (Table 5) = Disassembly time + movement time at workstation
+- **Handling time** (Table 5) == Disassembly time + waiting time at workstation
 - **Disassembly time** (Table 6) = Active processing time only, excludes movement to buffer
 - **N**: Total number of observations across all scenarios
 - **Mean/Std**: Original values including all data points
@@ -352,7 +351,7 @@ For more details about the analysis, see [`disassembly_and_handling_times_all_sc
 <!-- CITATION SECTION -->
 <!-- ================================================== -->
 ## Citation
-If you use this repository for your research or industry projects, please cite the dataset (https://doi.org/10.5281/zenodo.23282222) or the following article::
+If you use this repository for your research or industry projects, please cite the dataset (https://doi.org/10.5281/zenodo.23282222) or the following article:
 
 ```bibtex
 @article{JORDAN2025277,
