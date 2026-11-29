@@ -43,7 +43,7 @@ Learn more about our research and ongoing projects.
 This repository contains a dataset from six disassembly runs carried out in January 2025 at the Smart Production Lab (SPL) at the Institute for Machine Tools and Industrial Management (*iwb*) at the Technical University of Munich (https://iwb-spl.de/). The dataset provides the complete disassembly process data for 60 remotely controlled electric toy cars (RC cars). 
 
 A disassembly scenario combines two elements: a **system design scenario** (layout and workstation configuration) and a **product scenario** (incoming products and disassembly depths). Since these decisions are interdependent, multiple scenario combinations are possible. Comparing these scenarios is necessary to determine the economically and ecologically appropriate disassembly approach
-[(Jordan et al. 2024)](#jordan-et-al-2024) The six scenarios presented in this repository include system designs with three to five workstations, one to four product types per product portfolio, and various layouts. This provides diverse material flow data. The dataset for each scenario is divided into two types: gathered raw event data and pre-processed data, including an initial analysis of the performance of each disassembly scenario.
+[(Jordan et al. 2024)](#jordan-et-al-2024) The six scenarios presented in this repository include system designs with three to five workstations, one to four quality types per product portfolio, and various layouts. This provides diverse material flow data. The dataset for each scenario is divided into two types: gathered raw event data and pre-processed data, including an initial analysis of the performance of each disassembly scenario.
 
 ### Research Context
 The data was collected in the **Smart Production Lab (SPL)** at the Institute for Machine Tools and Industrial Management (iwb), Technical University of Munich. The SPL is a learning factory for lean, digital, automated, and circular manufacturing. It offers various disassembly system designs that represent different scenarios, building upon the infrastructure described in [Jordan et al. (2025)](#jordan-et-al-2025). As outlined in [Jordan et al. (2025)](#jordan-et-al-2025), the demonstrator facilitates the comparison of real-world data with synthetic simulation data. This enables the validation of disasembly simulation models while simultaneously exploring different disassembly system designs and the impact of the disassembly depth on the system performance. Beyond the proposed use for the validation of flexible disassembly simulation models, the data could be used for various purposes, such as comparing different layouts, benchmarking process mining techniques, and analyzing resource allocation policies in diverging material flows.
@@ -56,6 +56,8 @@ The dataset is an extension of the initial testing phase of the demonstrator, as
 Proceedings of the 58th CIRP Conference on Manufacturing Systems 2025
 
 [For more details, see the published article (Link)](https://doi.org/10.1016/j.procir.2025.03.040) 
+
+The dataset was used to validate the simulation framework [ce-dascen-sim](https://github.com/iwb/ce-dascen-sim)(https://doi.org/10.5281/zenodo.23281882). The handling times per process step served as simulation input, and the utilization rates and lead times served as reference values. The associated research article is currently under review and will be referenced here after its publication.
 
 ### Experimental Design
 A disassembly graph containing over 60 components was used to design four quality levels for the cars: Hail Damage (HD), Rear Damage (RD), Total Loss (TL), and Shock Absorber defects (SA). For each quality level, disassembly sequences were defined based on the graph structure. These sequences were subsequently translated into quality- and scenario-specific work instructions, which provided operators with a step-by-step disassembly plan and routing information for each production order.
@@ -350,7 +352,7 @@ For more details about the analysis, see [`disassembly_and_handling_times_all_sc
 <!-- CITATION SECTION -->
 <!-- ================================================== -->
 ## Citation
-If you use this repository for your research or industry projects, please cite the following article:
+If you use this repository for your research or industry projects, please cite the dataset (https://doi.org/10.5281/zenodo.23282222) or the following article::
 
 ```bibtex
 @article{JORDAN2025277,
@@ -369,7 +371,7 @@ author = {Patrick Jordan and Lasse Streibel and Niklas Lindholm and Wesal Maroof
 
 
 ## License
-This repository and its contents are licensed under the [MIT License](./LICENSE).
+This repository and its contents are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](./LICENSE).
 
 ### Acknowledgements
 This research was conducted at the Institute for Machine Tools and Industrial Management (*iwb*) at the Technical University of Munich. This research was funded by the Federal Ministry of Economic Affairs and Energy (BMWE) as part of the "Car2Car – Kreislauffahige, nachhaltige Fahrzeugverwertungskonzepte" project (19S22007H). The corresponding author wants to thank the more than 25 scientific colleagues from the *iwb* who participated in the disassembly runs in January 2025. Additionally, the author would like to express his gratitude to Patrick Schwartz for his assistance in the creation of the material flow diagrams.
